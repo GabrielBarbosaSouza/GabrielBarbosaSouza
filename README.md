@@ -47,12 +47,12 @@ Minha principal linguagem é **Python**, com ênfase em Programação Orientada 
 
 <br>
 
-## Projetos
+## Alguns Projetos
 
 | Projeto | Descrição |
 | :-- | :-- |
 | [Automação de Cadastro de Produtos](https://github.com/GabrielBarbosaSouza/automacao-cadastro-de-produtos) | Automação do processo de cadastro de produtos |
-| [SmartEco](https://github.com/ong-eg/SmartEco) | Site institucional |
+| [SmartEco](https://github.com/ong-eg/SmartEco) | Site institucional - Trabalho do 1° semestre na faculdade |
 | [SisChamados](https://github.com/GabrielBarbosaSouza/SISTEMA-DE-CHAMADOS-V2) | Sistema CRUD (criar, ler, atualizar e excluir registros) de chamados |
 | [SisAgendas](https://agenda.amplainformatica.com.br/) | Sistema CRUD de agendamentos para clínicas. Todos os direitos reservados à AMPLA Informática |
 
@@ -80,20 +80,6 @@ Minha principal linguagem é **Python**, com ênfase em Programação Orientada 
 
 <br>
 
-## Estatísticas
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GabrielBarbosaSouza&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=8B949E&locale=pt-br"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielBarbosaSouza&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&langs_count=6&locale=pt-br"/>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielBarbosaSouza&bg_color=0D1117&color=8B949E&line=E6EDF3&point=E6EDF3&area=true&area_color=21262D&hide_border=true&hide_title=true" width="100%"/>
-
-</div>
-
-<br>
 
 ## Contato
 
