@@ -54,7 +54,7 @@ Minha principal linguagem é **Python**, com ênfase em Programação Orientada 
 | [Automação de Cadastro de Produtos](https://github.com/GabrielBarbosaSouza/automacao-cadastro-de-produtos) | Automação do processo de cadastro de produtos |
 | [SmartEco](https://github.com/ong-eg/SmartEco) | Site institucional |
 | [SisChamados](https://github.com/GabrielBarbosaSouza/SISTEMA-DE-CHAMADOS-V2) | Sistema CRUD (criar, ler, atualizar e excluir registros) de chamados |
-| [SisAgendas](https://sisagenda.onrender.com/login) | Sistema CRUD de agendamentos para clínicas. Todos os direitos reservados à AMPLA Informática |
+| [SisAgendas](https://agenda.amplainformatica.com.br/) | Sistema CRUD de agendamentos para clínicas. Todos os direitos reservados à AMPLA Informática |
 
 <div align="center">
 <br>
